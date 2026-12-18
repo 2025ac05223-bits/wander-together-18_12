@@ -2,6 +2,8 @@
 
 A React web app for planning trips together, finding fellow travellers, and building a personal travel portfolio. See [SPEC.md](./SPEC.md) for the full product specification.
 
+**Live demo:** https://wandertogetherindecember.vercel.app (deployed on Vercel; `vercel.json` rewrites all routes to the single-page app).
+
 ## Getting started
 
 Requires Node.js 20+.
